@@ -1,0 +1,5 @@
+* Building from source
+
+- *setup* :: Open the module setting and select /Intellij IDEA Plugin SDK/ as project SDK
+- *run/test* :: Use /Run Configuration/ to run the plugin and tests # when there will be some
+- *release* :: /Build > Prepare plugin for deployment/ to generate the release package.
